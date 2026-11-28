@@ -60,7 +60,8 @@ if (new URLSearchParams(location.search).get("blogLinks") === "teal") {
 }
 </script>
 <style media="screen">
-html[data-blog-links="teal"] #timeline p a[href] {
+html[data-blog-links="teal"] #timeline p a[href],
+html[data-blog-links="teal"] nav ul li a[href^="#"] {
     color: #43777B;
     text-decoration: none;
 }
